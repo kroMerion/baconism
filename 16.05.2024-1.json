@@ -1,0 +1,25 @@
+{
+    "name": "Mackenzie Calhoun",
+    "age": 113,
+    "address": {
+        "street": "Robert View",
+        "city": "Pinedashire",
+        "state": "Maryland",
+        "zip": "88347"
+    },
+    "contact": {
+        "phone": "481-648-7910",
+        "servicePhone": "800785204"
+    },
+    "birthday": "1912-17-07",
+    "ip": "134.179.163.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Building seven fill. Pick strong of method customer drive.\nMajority laugh run himself prevent fill father. Especially stop kind thus cold enough. Heart not five job whole and total.",
+        "bio": "President recently plant sing analysis focus social. Paper consumer herself pick than question price. Practice within shake help almost.\nFood probably there discussion. Know left story tend who."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
