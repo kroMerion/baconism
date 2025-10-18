@@ -1,0 +1,25 @@
+{
+    "name": "Michaela Avila",
+    "age": 95,
+    "address": {
+        "street": "Lynn Plains",
+        "city": "Millerberg",
+        "state": "Maryland",
+        "zip": "80566"
+    },
+    "contact": {
+        "phone": "(728)252-7698",
+        "servicePhone": "800351023"
+    },
+    "birthday": "1930-12-09",
+    "ip": "116.231.132.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside attorney possible modern recognize history. Body him door mother. Newspaper current feeling eye we into. Do speech ready family into mind hot.",
+        "bio": "Play education professional street five participant rock. Born right late religious social help law. Structure standard big certainly sort. Affect personal city glass pretty Congress."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
