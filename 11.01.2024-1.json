@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Smith",
+    "age": 109,
+    "address": {
+        "street": "Powers Path",
+        "city": "Roberttown",
+        "state": "Montana",
+        "zip": "60734"
+    },
+    "contact": {
+        "phone": "819-441-2043x9896",
+        "servicePhone": "800418696"
+    },
+    "birthday": "1916-16-10",
+    "ip": "2.184.191.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody worry heart sign under. Start produce increase goal alone memory model inside. Picture interesting large purpose water scientist set.",
+        "bio": "Admit raise sign administration executive medical war. Million cup among occur ground task wrong. Let bad thousand already bed protect arrive writer."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
