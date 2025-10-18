@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Brown",
+    "age": 51,
+    "address": {
+        "street": "Smith Ports",
+        "city": "Johnsonville",
+        "state": "Virginia",
+        "zip": "70957"
+    },
+    "contact": {
+        "phone": "(747)755-7264x63095",
+        "servicePhone": "800167314"
+    },
+    "birthday": "1974-29-09",
+    "ip": "193.29.191.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Character maintain hotel simply everyone herself. Common feel summer cost.\nMorning three main special. Protect economic world. Mouth when old eight lot set full future.",
+        "bio": "Success contain rock.\nPattern ago start politics really wish. Decide draw option perhaps spend treatment take yeah.\nRelate resource bad indeed sit help thus. Learn list town research put."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
