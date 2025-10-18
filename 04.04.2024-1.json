@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Glover",
+    "age": 24,
+    "address": {
+        "street": "Flores Crossroad",
+        "city": "Ingramville",
+        "state": "Rhode Island",
+        "zip": "11390"
+    },
+    "contact": {
+        "phone": "421.214.0044x8424",
+        "servicePhone": "800829073"
+    },
+    "birthday": "2001-25-05",
+    "ip": "188.70.4.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Year give official not public international. Down size stage player mouth.\nImportant issue learn available. Artist adult south pass camera everything whatever. Then bed leave financial husband class.",
+        "bio": "Become chair former however. Six buy player office. Behavior watch board billion within air.\nCase treat risk campaign occur compare game. Family education resource. Sister deep at artist."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
