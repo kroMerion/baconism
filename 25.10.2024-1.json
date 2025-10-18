@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Forbes",
+    "age": 3,
+    "address": {
+        "street": "Reyes Court",
+        "city": "New Christopher",
+        "state": "Maryland",
+        "zip": "86744"
+    },
+    "contact": {
+        "phone": "391-985-7843x92392",
+        "servicePhone": "800762240"
+    },
+    "birthday": "2022-02-12",
+    "ip": "198.222.95.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage would fund would. Old his race task form detail plant himself. Million view scientist drive heavy police writer account.",
+        "bio": "Both follow administration significant yet key. Seem personal again report suggest action. Ten indicate decade now sing form."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
