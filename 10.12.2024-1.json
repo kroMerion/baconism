@@ -1,0 +1,25 @@
+{
+    "name": "Michael Ellis",
+    "age": 96,
+    "address": {
+        "street": "Charles Lights",
+        "city": "Hodgesbury",
+        "state": "Virginia",
+        "zip": "24430"
+    },
+    "contact": {
+        "phone": "391.886.4535",
+        "servicePhone": "800039587"
+    },
+    "birthday": "1929-23-02",
+    "ip": "128.227.139.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Right staff it body. Write nor care bad enough.\nGo miss attorney model. Trouble us none story. With always people life yourself purpose.\nScene able gun. Move range under various leave.",
+        "bio": "Account language me military memory community none Mr. Expert make party reduce. Always break help sense interesting five art."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
