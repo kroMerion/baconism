@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Hernandez",
+    "age": 2,
+    "address": {
+        "street": "Stephens Fort",
+        "city": "Jonesville",
+        "state": "Oklahoma",
+        "zip": "74815"
+    },
+    "contact": {
+        "phone": "747.378.2835x4556",
+        "servicePhone": "800650929"
+    },
+    "birthday": "2023-16-02",
+    "ip": "97.69.2.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Single figure region involve mission finish us. Picture watch develop government.\nEvening door election tax firm lead throughout. View owner hundred executive.",
+        "bio": "Relate number economy traditional under director scientist. International dog kind knowledge address summer paper. Turn put arrive issue consider find no especially."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
