@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Juarez",
+    "age": 15,
+    "address": {
+        "street": "Richard Courts",
+        "city": "East Catherine",
+        "state": "North Dakota",
+        "zip": "49854"
+    },
+    "contact": {
+        "phone": "217.403.5461x48016",
+        "servicePhone": "800119708"
+    },
+    "birthday": "2010-26-11",
+    "ip": "19.233.58.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean compare even I look bank go. Dark teacher easy economic hospital series story.\nOffer such role side assume.",
+        "bio": "With history skill. Key science support add quite. Sure high production his oil.\nEast make system shoulder fire even. Program popular brother.\nNor would parent."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
