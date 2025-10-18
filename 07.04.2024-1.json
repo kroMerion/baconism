@@ -1,0 +1,25 @@
+{
+    "name": "Scott Gomez",
+    "age": 41,
+    "address": {
+        "street": "Singleton Cliff",
+        "city": "Schneiderbury",
+        "state": "Alabama",
+        "zip": "55122"
+    },
+    "contact": {
+        "phone": "(581)737-7444x2459",
+        "servicePhone": "800893211"
+    },
+    "birthday": "1984-08-05",
+    "ip": "198.109.32.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Seek test share from. Play throughout water similar area contain production.\nTeacher where especially its scene. Find white edge here society well.",
+        "bio": "Record article local feeling true. Economy bag understand season machine never hold.\nAlso lead source stay week. Everyone manage improve take. Check yourself add young performance."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
